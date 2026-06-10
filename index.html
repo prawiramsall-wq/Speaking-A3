@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced Speaking Exercise 3</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f7fb;
+padding:20px;
+}
+
+.container{
+max-width:950px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+h1{
+text-align:center;
+color:#0a66c2;
+}
+
+.exercise{
+display:none;
+}
+
+.exercise.active{
+display:block;
+}
+
+.topic{
+background:#eef5ff;
+padding:20px;
+border-radius:10px;
+margin:20px 0;
+}
+
+.guide{
+background:#fff4d6;
+padding:15px;
+border-radius:10px;
+line-height:1.8;
+margin-bottom:15px;
+}
+
+.nav-buttons{
+display:flex;
+justify-content:space-between;
+margin-top:20px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:#0a66c2;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#084d93;
+}
+
+.finish{
+display:none;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Advanced Speaking Exercise 3</h1>
+
+<h3>🎙️ Argumentative Speaking</h3>
+
+<p>
+Choose whether you agree or disagree with the statement.
+Present your arguments clearly, support them with examples, respond to opposing views, and conclude your opinion.
+Speak for approximately 3–5 minutes.
+</p>
+
+<!-- TOPIC 1 -->
+<div class="exercise active" id="q1">
+
+<h3>Exercise 1 of 6</h3>
+
+<div class="topic">
+<h2>Students Should Be Allowed to Use Smartphones in Class.</h2>
+</div>
+
+<div class="guide">
+• Do you agree or disagree?<br>
+• Give at least two reasons.<br>
+• Address an opposing opinion.<br>
+• Conclude your argument.
+</div>
+
+<div class="nav-buttons">
+<div></div>
+<button onclick="next(1)">Next →</button>
+</div>
+
+</div>
+
+<!-- TOPIC 2 -->
+<div class="exercise" id="q2">
+
+<h3>Exercise 2 of 6</h3>
+
+<div class="topic">
+<h2>Social Media Does More Harm Than Good.</h2>
+</div>
+
+<div class="guide">
+• State your position.<br>
+• Explain your arguments.<br>
+• Give real-life examples.<br>
+• Respond to the opposite view.
+</div>
+
+<div class="nav-buttons">
+<button onclick="previous(2)">← Previous</button>
+<button onclick="next(2)">Next →</button>
+</div>
+
+</div>
+
+<!-- TOPIC 3 -->
+<div class="exercise" id="q3">
+
+<h3>Exercise 3 of 6</h3>
+
+<div class="topic">
+<h2>School Uniforms Should Be Mandatory.</h2>
+</div>
+
+<div class="guide">
+• Agree or disagree.<br>
+• Explain your reasons.<br>
+• Consider alternative opinions.<br>
+• Give a conclusion.
+</div>
+
+<div class="nav-buttons">
+<button onclick="previous(3)">← Previous</button>
+<button onclick="next(3)">Next →</button>
+</div>
+
+</div>
+
+<!-- TOPIC 4 -->
+<div class="exercise" id="q4">
+
+<h3>Exercise 4 of 6</h3>
+
+<div class="topic">
+<h2>Online Learning Can Replace Traditional Classrooms.</h2>
+</div>
+
+<div class="guide">
+• Present your position.<br>
+• Compare both systems.<br>
+• Support your opinion with examples.
+</div>
+
+<div class="nav-buttons">
+<button onclick="previous(4)">← Previous</button>
+<button onclick="next(4)">Next →</button>
+</div>
+
+</div>
+
+<!-- TOPIC 5 -->
+<div class="exercise" id="q5">
+
+<h3>Exercise 5 of 6</h3>
+
+<div class="topic">
+<h2>University Education Is Necessary for Success.</h2>
+</div>
+
+<div class="guide">
+• Do you agree?<br>
+• Why or why not?<br>
+• Give supporting examples.<br>
+• Address opposing arguments.
+</div>
+
+<div class="nav-buttons">
+<button onclick="previous(5)">← Previous</button>
+<button onclick="next(5)">Next →</button>
+</div>
+
+</div>
+
+<!-- TOPIC 6 -->
+<div class="exercise" id="q6">
+
+<h3>Exercise 6 of 6</h3>
+
+<div class="topic">
+<h2>Artificial Intelligence Will Improve Education.</h2>
+</div>
+
+<div class="guide">
+• State your opinion.<br>
+• Explain benefits and risks.<br>
+• Support your ideas with examples.<br>
+• End with a strong conclusion.
+</div>
+
+<div class="nav-buttons">
+<button onclick="previous(6)">← Previous</button>
+<button onclick="finishExercise()">Finish</button>
+</div>
+
+</div>
+
+<!-- FINISH -->
+
+<div class="finish" id="finish">
+
+<h2>🏆 Congratulations!</h2>
+
+<p>
+You have completed all Advanced Speaking Activities.
+</p>
+
+<p>
+You practiced presenting arguments, defending opinions, and speaking critically about complex issues.
+</p>
+
+<p>
+You have now completed the Beginner, Intermediate, and Advanced Speaking Program.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function next(number){
+
+document.getElementById("q"+number)
+.classList.remove("active");
+
+document.getElementById("q"+(number+1))
+.classList.add("active");
+
+}
+
+function previous(number){
+
+document.getElementById("q"+number)
+.classList.remove("active");
+
+document.getElementById("q"+(number-1))
+.classList.add("active");
+
+}
+
+function finishExercise(){
+
+document.getElementById("q6")
+.classList.remove("active");
+
+document.getElementById("finish")
+.style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
